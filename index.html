@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wisconsin State Code - Официальный свод законов штата Висконсин</title>
+    <meta name="description" content="Официальный портал законодательства правительства штата Висконсин">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Веб-контейнер -->
+    <div class="container">
+
+        <!-- Верхняя панель информации -->
+        <div class="top-bar">
+            <div class="top-bar__container">
+                <span class="top-bar__item">Government of the State of Wisconsin</span>
+                <span class="top-bar__item">Official Legislative Portal</span>
+                <span class="top-bar__item">City of Greenville</span>
+            </div>
+        </div>
+
+        <!-- Хедер -->
+        <header class="header">
+            <div class="header__container">
+                <div class="header__logo">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L2 7V17L12 22L22 17V7L12 2Z" stroke="#C5A059" stroke-width="2" stroke-linejoin="round"/>
+                            <path d="M12 22V12" stroke="#C5A059" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M12 7L12 12" stroke="#C5A059" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M2 7L22 7" stroke="#C5A059" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="logo-text">
+                        <h1 class="logo-text__main">Wisconsin State Code</h1>
+                        <p class="logo-text__subtitle">Official Legislative Portal</p>
+                    </div>
+                </div>
+
+                <div class="header__search">
+                    <div class="search-wrapper">
+                        <svg class="search-icon" viewBox="0 0 24 24" fill="none">
+                            <circle cx="11" cy="11" r="8" stroke="#C5A059" stroke-width="2"/>
+                            <path d="M21 21L16.65 16.65" stroke="#C5A059" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <input type="text" class="search-input" id="searchInput" placeholder="Поиск по кодексу...">
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Навигация -->
+        <nav class="main-nav">
+            <div class="nav-container">
+                <button class="nav-btn active" data-section="highway">🚗 Дорожный кодекс</button>
+                <button class="nav-btn" data-section="criminal">⚖️ Уголовный кодекс</button>
+                <button class="nav-btn" data-section="administrative">📌 Административный кодекс</button>
+                <button class="nav-btn" data-section="tax">📊 Налоговый кодекс</button>
+            </div>
+        </nav>
+
+        <!-- Основной контент -->
+        <main class="main-content">
+
+            <!-- Баннер -->
+            <div class="hero-section">
+                <div class="hero-content">
+                    <h2 class="hero-title">Официальный свод законов и нормативных актов</h2>
+                    <h3 class="hero-subtitle">Штата Висконсин, город Гринвиль</h3>
+                    <p class="hero-text">Данный портал представляет собой официальный репозиторий всех действующих законов, правил и регулирований, принятых законодательными органами штата Висконсин. Ваш надежный источник информации о правоприменительной практике и законодательных нормах.</p>
+                    <a href="#highway-code" class="hero-btn">Перейти к кодексу</a>
+                </div>
+            </div>
+
+            <!-- Быстрый доступ -->
+            <section class="quick-access">
+                <h3 class="section-title">Быстрый доступ к разделам</h3>
+                <div class="access-cards">
+                    <a href="#highway-code" class="access-card">
+                        <div class="card-icon">🚗</div>
+                        <h4>Дорожный кодекс</h4>
+                        <p>Правила дорожного движения, штрафы и санкции</p>
+                    </a>
+                    <a href="#criminal-code" class="access-card">
+                        <div class="card-icon">⚖️</div>
+                        <h4>Уголовный кодекс</h4>
+                        <p>Преступления, наказания и меры ответственности</p>
+                    </a>
+                    <a href="#administrative-code" class="access-card">
+                        <div class="card-icon">📌</div>
+                        <h4>Административный кодекс</h4>
+                        <p>Административные правонарушения и меры воздействия</p>
+                    </a>
+                    <a href="#tax-code" class="access-card">
+                        <div class="card-icon">📊</div>
+                        <h4>Налоговый кодекс</h4>
+                        <p>Налогообложение и финансовые регулирования</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Дорожный кодекс -->
+            <section class="code-section" id="highway-code" data-section="highway">
+                <div class="code-header">
+                    <div class="code-header__icon">🚗</div>
+                    <div class="code-header__text">
+                        <h2>ДОРОЖНЫЙ КОДЕКС ШТАТА ВИСКОНСИН</h2>
+                        <p class="code-header__subtitle">Город Гринвиль</p>
+                    </div>
+                </div>
+                <div class="code-content" id="highway-content">
+                    <!-- Контент будет заполнен через JavaScript -->
+                </div>
+            </section>
+
+            <!-- Уголовный кодекс -->
+            <section class="code-section" id="criminal-code" data-section="criminal" style="display: none;">
+                <div class="code-header">
+                    <div class="code-header__icon">⚖️</div>
+                    <div class="code-header__text">
+                        <h2>УГОЛОВНЫЙ КОДЕКС ШТАТА ВИСКОНСИН</h2>
+                        <p class="code-header__subtitle">Город Гринвиль (RP)</p>
+                    </div>
+                </div>
+                <div class="code-content" id="criminal-content">
+                    <!-- Контент будет заполнен через JavaScript -->
+                </div>
+            </section>
+
+            <!-- Административный кодекс -->
+            <section class="code-section" id="administrative-code" data-section="administrative" style="display: none;">
+                <div class="code-header">
+                    <div class="code-header__icon">📌</div>
+                    <div class="code-header__text">
+                        <h2>АДМИНИСТРАТИВНЫЙ КОДЕКС ШТАТА ВИСКОНСИН</h2>
+                        <p class="code-header__subtitle">Город Гринвиль (RP)</p>
+                    </div>
+                </div>
+                <div class="code-content" id="administrative-content">
+                    <!-- Контент будет заполнен через JavaScript -->
+                </div>
+            </section>
+
+            <!-- Налоговый кодекс -->
+            <section class="code-section" id="tax-code" data-section="tax" style="display: none;">
+                <div class="code-header">
+                    <div class="code-header__icon">📊</div>
+                    <div class="code-header__text">
+                        <h2>НАЛОГОВЫЙ КОДЕКС ШТАТА ВИСКОНСИН</h2>
+                        <p class="code-header__subtitle">Город Гринвиль (RP)</p>
+                    </div>
+                </div>
+                <div class="code-content" id="tax-content">
+                    <!-- Контент будет заполнен через JavaScript -->
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Футер -->
+        <footer class="footer">
+            <div class="footer__container">
+                <div class="footer__column">
+                    <h4>Wisconsin State Code</h4>
+                    <p>Официальный портал законодательства штата Висконсин</p>
+                    <p>Город Гринвиль</p>
+                </div>
+                <div class="footer__column">
+                    <h4>Быстрые ссылки</h4>
+                    <ul>
+                        <li><a href="#highway-code">Дорожный кодекс</a></li>
+                        <li><a href="#criminal-code">Уголовный кодекс</a></li>
+                        <li><a href="#administrative-code">Административный кодекс</a></li>
+                        <li><a href="#tax-code">Налоговый кодекс</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h4>Информация</h4>
+                    <ul>
+                        <li><a href="#">О портале</a></li>
+                        <li><a href="#">Контакты</a></li>
+                        <li><a href="#">Обратная связь</a></li>
+                        <li><a href="#">Карта сайта</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <div class="footer-logo">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L2 7V17L12 22L22 17V7L12 2Z" stroke="#C5A059" stroke-width="1.5" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <p class="footer-copyright">© 2026 Правительство штата Висконсин. Все права защищены.</p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Кнопка наверх -->
+        <button class="scroll-top" id="scrollTop">
+            <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 19V5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M5 12L12 5L19 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </button>
+
+    </div>
+
+    <!-- Оглавление (слева) -->
+    <div class="toc-sidebar">
+        <div class="toc-header">
+            <h4>Оглавление</h4>
+            <button class="toc-close" id="tocClose">×</button>
+        </div>
+        <div class="toc-content" id="tocContent">
+            <!-- Оглавление будет сгенерировано JS -->
+        </div>
+    </div>
+
+    <!-- Боковое меню оглавления (десктоп) -->
+    <div class="toc-desktop">
+        <div class="toc-desktop-header">
+            <h4>Оглавление</h4>
+        </div>
+        <div class="toc-content" id="tocDesktopContent">
+            <!-- Оглавление будет сгенерировано JS -->
+        </div>
+    </div>
+
+    <!-- Оверлей для мобильного оглавления -->
+    <div class="toc-overlay" id="tocOverlay"></div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
